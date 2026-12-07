@@ -16,11 +16,11 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:12px}
-body{background:#b81d14;color:var(--ink);font-family:"BIZ UDPGothic","Noto Sans JP",sans-serif;line-height:1.7;-webkit-text-size-adjust:100%;padding-bottom:0}
+body{background:#fff;color:var(--ink);font-family:"BIZ UDPGothic","Noto Sans JP",sans-serif;line-height:1.7;-webkit-text-size-adjust:100%;padding-bottom:0}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
 .sp{display:inline}
-.wrap{max-width:480px;margin:0 auto;background:var(--cream);overflow:hidden}
+.wrap{max-width:480px;margin:0 auto;background:#fff;overflow:hidden}
 .num{font-family:"Helvetica Neue",Helvetica,Arial,"Noto Sans JP",sans-serif;font-weight:700;letter-spacing:-.01em}
 
 /* ---------- section head ---------- */
@@ -142,10 +142,6 @@ a{color:inherit;text-decoration:none}
 
 .foot{text-align:center;font-size:12px;color:#7a6a5a;padding:24px 16px}
 
-@media (min-width:751px){
-  body{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='30' viewBox='0 0 60 30'%3E%3Cg fill='none' stroke='%23f3c96b' stroke-opacity='.14' stroke-width='1.2'%3E%3Ccircle cx='30' cy='30' r='28'/%3E%3Ccircle cx='30' cy='30' r='21'/%3E%3Ccircle cx='30' cy='30' r='14'/%3E%3Ccircle cx='0' cy='15' r='28'/%3E%3Ccircle cx='0' cy='15' r='21'/%3E%3Ccircle cx='0' cy='15' r='14'/%3E%3Ccircle cx='60' cy='15' r='28'/%3E%3Ccircle cx='60' cy='15' r='21'/%3E%3Ccircle cx='60' cy='15' r='14'/%3E%3C/g%3E%3C/svg%3E") #b81d14}
-  .wrap{box-shadow:0 0 0 4px #d9b268,0 0 40px rgba(60,10,5,.45)}
-}
 
 /* ---------- product FV (no motion) ---------- */
 .pfv{color:#fff;text-align:center;background:radial-gradient(ellipse 80% 45% at 50% 40%,rgba(255,214,120,.4),transparent 70%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='30' viewBox='0 0 60 30'%3E%3Cg fill='none' stroke='%23f3c96b' stroke-opacity='.16' stroke-width='1.2'%3E%3Ccircle cx='30' cy='30' r='28'/%3E%3Ccircle cx='30' cy='30' r='21'/%3E%3Ccircle cx='30' cy='30' r='14'/%3E%3Ccircle cx='0' cy='15' r='28'/%3E%3Ccircle cx='0' cy='15' r='21'/%3E%3Ccircle cx='0' cy='15' r='14'/%3E%3Ccircle cx='60' cy='15' r='28'/%3E%3Ccircle cx='60' cy='15' r='21'/%3E%3Ccircle cx='60' cy='15' r='14'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(180deg,#d7321f 0%,#b81d14 60%,#8e140d 100%)}
@@ -175,52 +171,17 @@ a{color:inherit;text-decoration:none}
 .pfv-term p small{font-size:14px}
 .bag{border-top:none}
 .detail-ttl{background:var(--red);color:#fff;text-align:center;font-size:20px;font-weight:700;letter-spacing:.15em;padding:14px 10px}
-.detail img{width:100%}
+.detail img,.top{width:100%}
 </style>
 </head>
 <body>
 <div class="wrap">
 
-<!-- 上部：福袋ブロンズ -->
-<header class="pfv">
-  <p class="pfv-band">新春 HAPPY BAG 2027</p>
-  <div class="pfv-in">
-    <p class="pfv-lead">＼ 未発売の<b>みかん味</b>が必ず入る！ ／</p>
-    <p class="pfv-name">優光泉<strong>福袋ブロンズ</strong></p>
-    <p class="pfv-year">2027</p>
-    <div class="pfv-stage">
-      <div class="pfv-plate"><img src="img/bronze.jpg" alt="優光泉 福袋ブロンズのセット内容"></div>
-      <div class="pfv-free">送料<br>無料</div>
-    </div>
-    <div class="pfv-price"><p class="deal">4,000円<br>以上お得！</p><p class="big">17,000<small>円</small><sup>(税込)</sup></p></div>
-    <p class="pfv-total">合計金額 21,000円(税込)以上の商品が詰まって</p>
-  </div>
-  <div class="pfv-term">
-    <span class="lbl">販売期間</span>
-    <p><span class="num">2027年1月15日<small>(金)</small> 23:59<small>まで</small></span></p>
-  </div>
-</header>
-
-<!-- BRONZE -->
-<section class="bag" id="bronze">
-  <p class="bag-lead">自分のペースでファスティングを<br>頑張りたい方におすすめ！</p>
-  <div class="set"><h3>セット内容<span>全<b>7</b>点</span></h3><ul>
-    <li><span class="th tall"><img src="img/item/standard.jpg" alt=""></span><span class="nm">優光泉 600mlボトル</span><span class="q"><b>2</b>本</span></li>
-    <li><span class="th tall"><img src="img/item/mikan.jpg" alt=""></span><span class="nm">優光泉 600mlボトル<em>（ミカン）</em></span><span class="q"><b>1</b>本</span></li>
-    <li><span class="th"><img src="img/item/pocket.jpg" alt=""></span><span class="nm">ポケット優光泉<em>（15包）</em></span><span class="q"><b>1</b>箱</span></li>
-    <li><span class="th"><img src="img/item/otameshi.jpg" alt=""></span><span class="nm">4種お試しセット<em>（8包）</em></span><span class="q"><b>1</b>箱</span></li>
-    <li><span class="th"><img src="img/item/kuwa.jpg" alt=""></span><span class="nm">くわタブレット</span><span class="q"><b>1</b>袋</span></li>
-    <li><span class="th"><img src="img/item/jugo.jpg" alt=""></span><span class="nm">国産十五穀米</span><span class="q"><b>1</b>個</span></li>
-  </ul></div>
-  <div class="priceblk">
-    <p class="total">合計金額 <span class="num">21,000</span>円(税込)以上の商品が詰まって</p>
-    <div class="row"><p class="deal">4,000円<br>以上お得！</p><p class="big num">17,000<small>円</small><sup>(税込)</sup></p></div>
-  </div>
-</section>
+<!-- 上部（支給画像） -->
+<img class="top" src="img/top_bronze.jpg" alt="優光泉 福袋 2027 ブロンズ 22%OFF 17,000円 送料無料 期間限定販売 2027年1月15日 23:59まで ブロンズ福袋のセット内容">
 
 <!-- 商品詳細（現行ページの画像） -->
 <section class="detail">
-  <h2 class="detail-ttl">商品詳細</h2>
   <img src="https://image.rakuten.co.jp/danjiki-dojo/cabinet/item/fuku/2026_fukubukuro_16.jpg" alt="" loading="lazy">
   <img src="https://image.rakuten.co.jp/danjiki-dojo/cabinet/item/fuku/2026_fukubukuro_17.jpg" alt="" loading="lazy">
   <img src="https://image.rakuten.co.jp/danjiki-dojo/cabinet/item/fuku/2026_fukubukuro_18.jpg" alt="" loading="lazy">
